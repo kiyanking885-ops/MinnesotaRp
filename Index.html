@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minnesota State Roleplay | Official</title>
+    <style>
+        :root {
+            --glass: rgba(10, 10, 10, 0.85);
+            --accent: #007AFF;
+            --border: rgba(255, 255, 255, 0.1);
+            --text-secondary: rgba(255, 255, 255, 0.5);
+        }
+
+        body, html {
+            margin: 0; padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+            background-color: #000; color: #fff;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        /* Anti-Gravity Fixed Background (Staff Car) */
+        .bg-layer {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://cdn.discordapp.com/attachments/1444426576065204345/1490708297714503750/image.png?ex=69d509ca&is=69d3b84a&hm=97f9f6d7e37a7ad06c5b7aa8dc86b0dc8ec985bacd53ced3ac3e87b220b1e97b&') no-repeat center center;
+            background-size: cover; filter: blur(40px) brightness(0.3);
+            z-index: -1; transform: scale(1.1);
+        }
+
+        .trademark-top {
+            text-align: center; padding: 15px; font-size: 10px;
+            letter-spacing: 4px; color: var(--text-secondary);
+            text-transform: uppercase; background: rgba(0,0,0,0.6);
+            border-bottom: 1px solid var(--border);
+        }
+
+        /* Apple-Style Navigation */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 15px 8%; background: var(--glass);
+            backdrop-filter: blur(30px); -webkit-backdrop-filter: blur(30px);
+            position: sticky; top: 0; z-index: 100;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo-nav { height: 50px; }
+
+        .btn-join {
+            background: #fff; color: #000; padding: 10px 24px;
+            border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 13px;
+            transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-join:hover { transform: scale(1.05); background: var(--accent); color: white; }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center;
+            padding: 0 20px;
+        }
+        .hero img { width: 160px; margin-bottom: 30px; filter: drop-shadow(0 0 20px rgba(255,255,255,0.1)); }
+        .hero h1 { font-size: clamp(45px, 8vw, 85px); letter-spacing: -4px; margin: 0; font-weight: 800; line-height: 1; }
+        .hero p { color: var(--text-secondary); font-size: 20px; max-width: 700px; margin-top: 25px; line-height: 1.5; }
+
+        /* Content Sections */
+        .section { padding: 100px 10%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border);
+            border-radius: 30px; overflow: hidden; transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .card:hover { transform: translateY(-12px); background: rgba(255, 255, 255, 0.08); border-color: rgba(255,255,255,0.2); }
+        .card-img { width: 100%; height: 230px; object-fit: cover; border-bottom: 1px solid var(--border); }
+        .card-body { padding: 40px; }
+        .card h3 { margin: 0 0 10px 0; font-size: 26px; letter-spacing: -1px; }
+        .card p { color: var(--text-secondary); margin-bottom: 30px; font-size: 16px; line-height: 1.6; }
+
+        /* Marketplace Placeholder */
+        .under-construction {
+            padding: 60px; border: 1px dashed rgba(255,255,255,0.15);
+            text-align: center; border-radius: 30px; color: var(--text-secondary);
+            text-transform: uppercase; letter-spacing: 3px; font-size: 12px;
+        }
+
+        footer { 
+            padding: 80px 20px; text-align: center; border-top: 1px solid var(--border); 
+            font-size: 11px; letter-spacing: 2px; color: var(--text-secondary);
+            background: rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-layer"></div>
+    <div class="trademark-top">“Here to make your experience great every moment” ™</div>
+
+    <nav>
+        <img src="https://cdn.discordapp.com/attachments/1444426576065204345/1490708299539284060/Untitled323_20260118210111.png?ex=69d509ca&is=69d3b84a&hm=e30ff25cef6d64d9ff9938b29be3a24ecc1ab1f2e1786169d03d873ca7bddec3&" class="logo-nav" alt="MSRP Logo">
+        <a href="https://discord.gg/minsrp" class="btn-join">JOIN DISCORD</a>
+    </nav>
+
+    <section class="hero">
+        <img src="https://cdn.discordapp.com/attachments/1444426576065204345/1490708299539284060/Untitled323_20260118210111.png?ex=69d509ca&is=69d3b84a&hm=e30ff25cef6d64d9ff9938b29be3a24ecc1ab1f2e1786169d03d873ca7bddec3&" alt="MSRP Logo">
+        <h1>Minnesota State</h1>
+        <p>The best Minnesota Roleplay server ever. 500+ members and scaling rapidly to 1,000. Professional VC-only environment.</p>
+    </section>
+
+    <section class="section" id="departments">
+        <div class="grid">
+            <div class="card">
+                <img src="https://cdn.discordapp.com/attachments/1444426576065204345/1490708298914201630/Roblox_3_04_2026_2_58_03_PM.png?ex=69d509ca&is=69d3b84a&hm=dedfa838a525c88e93061c66ce4eea91abac1eaf799bedc3e2d373a16939c6ad&" class="card-img" alt="State Patrol">
+                <div class="card-body">
+                    <h3>State Patrol</h3>
+                    <p>Maintaining safety and law enforcement across the state highways.</p>
+                    <a href="https://discord.gg/wZvtU3DcZD" class="btn-join" style="background: var(--accent); color: #fff;">Join Patrol</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.discordapp.com/attachments/1444426576065204345/1490708298390044762/Roblox_30_03_2026_1_20_57_PM.png?ex=69d509ca&is=69d3b84a&hm=6c970d0cca9ae0c7a59720b7d4c84a05dd1f35ac8a8adf2d17ed2293f700a649&" class="card-img" alt="Moorhead PD">
+                <div class="card-body">
+                    <h3>Moorhead Police</h3>
+                    <p>Dedicated urban protection and community-focused policing.</p>
+                    <a href="https://discord.gg/WtwEDpvhMH" class="btn-join">Join Police</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.discordapp.com/attachments/1444426576065204345/1490708298016620699/Screenshot_2026-03-09_214133_1.png?ex=69d509ca&is=69d3b84a&hm=af827cb275f2e1230be14c254d6d0575e7ae988c692a9da6eadbce81f1d38604&" class="card-img" alt="Moorhead Fire">
+                <div class="card-body">
+                    <h3>Moorhead Fire</h3>
+                    <p>Rapid emergency response and fire suppression excellence.</p>
+                    <a href="https://discord.gg/ruJsZQp8w" class="btn-join" style="background: #D10000; color: #fff;">Join Fire</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="grid">
+            <div class="card">
+                <div class="card-body">
+                    <h3>Media & Career</h3>
+                    <p>Connect with us on TikTok or access the Staff Dashboard for applications.</p>
+                    <a href="https://www.tiktok.com/@minnesotastateroleplayy" class="btn-join">TikTok Account</a>
+                    <a href="https://discord.com/channels/1474501488574206056/1474503357623435426" class="btn-join" style="background: transparent; color: #fff; border: 1px solid #fff; margin-top: 10px; display: inline-block;">Staff Dashboard</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-body">
+                    <h3>Marketplace</h3>
+                    <div class="under-construction">Under Construction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        MADE BY GRAMPS • MINNESOTA STATE ROLEPLAY OFFICIAL
+    </footer>
+
+</body>
+</html>
